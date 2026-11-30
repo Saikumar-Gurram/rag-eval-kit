@@ -1,0 +1,9 @@
+{
+  "retrieval_recall": 0.9,
+  "mrr": 0.8,
+  "fact_coverage": 0.8,
+  "faithfulness": 0.9,
+  "citation_precision": 0.85,
+  "abstention_accuracy": 0.9,
+  "p95_latency_ms": 2500
+}
